@@ -87,3 +87,5 @@ Return:
 3. **Claim-evidence map** for major claims if the draft contains claims.
 4. **Required evidence/decisions list** rather than inventing missing facts.
 5. **Self-review checklist:** clarity, flow, plain prose style, terminology consistency, RQ alignment, unsupported claims, missing evidence.
+
+Also run `references/critique-checklist.md` on every review. It holds the per-chapter checks (Chapters 1 to 7 and cross-chapter consistency).

@@ -25,6 +25,7 @@ Load only the reference needed for the current task:
 - Chapter 3 Methodology: `references/methodology.md`
 - Chapter 4 Resources/Budget and Chapter 5 Time Plan: `references/budget-timeline.md`
 - Flow, reverse outlining, claim-evidence mapping, adversarial review: `references/review.md`
+- Critique of any chapter (checks from real review rounds, per chapter): `references/critique-checklist.md`
 - Plain prose, ASCII punctuation, PDF-safe layout: `references/prose-style.md`
 - What belongs in which chapter, and what to cut when told something is over-scoped: `references/chapter-boundaries.md`
 - Cover page, PDF/Word build, hyphens and page numbers: `references/pdf-output.md`
@@ -53,7 +54,7 @@ When asked to draft or revise a chapter, follow `references/prose-style.md` in t
 3. A claim-evidence map: `Claim | Evidence | Status (supported / needs citation / needs evidence / overclaim) | Fix`.
 4. A short self-review checklist: clarity, flow, plain prose style, terminology consistency, RQ alignment, unsupported claims, missing evidence.
 
-When asked to review a proposal, return: verdict, issues ranked `critical / major / minor` with location, why the issue fails the proposal criteria, and a concrete fix. End with the required-evidence list.
+When asked to review a proposal or any chapter, run `references/critique-checklist.md` as well as `references/review.md`, then return: verdict, issues ranked `critical / major / minor` with location, why the issue fails the proposal criteria, and a concrete fix. End with the required-evidence list.
 
 ## Gotchas
 
