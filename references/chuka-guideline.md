@@ -2,7 +2,7 @@
 
 Source: **Chuka University, Department of Computer Science — ASCS 483: Software Project 1 / COSC 482: Computer Systems Project 1, Project Documentation** (course guideline PDF supplied by the student).
 
-This skill adapts the guideline's **proposal-facing Chapter 1-5 structure** to a research proposal. The original document also describes a full Phase 1 report with software investigation/design Chapters 6-7 and an oral project demonstration; include those only when the supervisor/department explicitly requires them.
+**This guideline is the template.** In project mode (the default) follow its headings, numbering, cover page and formatting exactly; see `references/project-proposal.md` for permitted additions. The proposal phase is Chapters 1 to 5. Chapters 6 (system investigation, analysis and requirements) and 7 (system design) are written for the full Phase 1 documentation. In research mode, adapt Chapters 1 to 5 and omit 6 and 7 unless the supervisor requires them.
 
 ## Course context from the guideline
 
@@ -50,7 +50,7 @@ The guideline's table of contents lists:
 - Appendices (named `Appendix A: Questionnaire`, `Appendix B: Interview Questions`, etc.)
 - References (APA style)
 
-For a research proposal, the recommended core is Chapters 1-5 with research-proposal content: explicit research questions, related-work critique, research design, data/evaluation, ethics, resources, and schedule. If a research-question subsection is allowed, place it beside Aim/Objectives in Chapter 1; otherwise embed it clearly under the proposed solution/aim.
+In research mode, the recommended core is Chapters 1-5 with research-proposal content: explicit research questions, related-work critique, research design, data/evaluation, ethics, resources, and schedule. If a research-question subsection is allowed, place it beside Aim/Objectives in Chapter 1; otherwise embed it clearly under the proposed solution/aim.
 
 ## Cover page details
 

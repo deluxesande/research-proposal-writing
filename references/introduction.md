@@ -14,7 +14,7 @@ The guideline's Chapter 1 layout:
   - 1.3.2 Objectives
 - 1.4 Significance of Project
 
-Preferred Chapter 1 order (the student confirmed this): 1.1 Background to the Study; 1.2 Problem Statement; 1.3 Main and Specific Objectives (1.3.1 Main Objective, 1.3.2 Specific Objectives); 1.4 Research Questions and Hypotheses (1.4.1, 1.4.2); 1.5 Significance and Justification of the Study; 1.6 Scope of the Study; 1.7 Limitations and Assumptions (1.7.1, 1.7.2); 1.8 Operational Definitions (one line each, only for terms the objectives and hypotheses depend on); 1.9 Expected Outputs and Deliverables; then References. In project mode, 1.4 is Research Questions and Evaluation Criteria unless the supervisor wants hypotheses (see `references/project-proposal.md`). There is no separate Introduction, Proposed Solution, or Conceptual Framework section: describe the solution under Expected Outputs. Use "study", not "project". See `references/chapter-boundaries.md` for what to keep out of this chapter.
+Project mode (default): use the template headings exactly (1.0 to 1.4, with 1.3.1 Aim and 1.3.2 Objectives) and add 1.3.3 Research Questions, 1.3.4 Evaluation Criteria, 1.5 Scope, Limitations and Assumptions, and 1.6 Operational Definitions only as additions. Deliverables go inside 1.3. See `references/project-proposal.md` and `references/chapter-boundaries.md`.
 
 If the supervisor template allows a separate **Research Questions** subsection, place it next to Aim/Objectives; otherwise integrate the questions clearly in 1.3/Objectives.
 
