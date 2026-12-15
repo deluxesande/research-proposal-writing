@@ -18,6 +18,7 @@ Use this when reviewing any chapter, not only Chapter 1. These checks come from 
 12. **Dangling references after a cut.** When evidence is moved to another section, check that the later section still introduces what it refers to ("the sources a student turns to instead" needs "such as the internet, friends, lecturers and books" or "other sources").
 13. **Stacked hedges.** One hedge per claim. "It is reasonable to expect that ... may" becomes "... may".
 14. **Design rationale.** A one-line rationale in Chapter 1 (for example ordinary processors) is fine, but Chapter 3 or 7 must confirm it. Flag it if nothing later owns it.
+15. **Saying a comparison twice.** An objective should state the comparison once ("compared with" or "judged by comparing", not both). Put the explanation of a measure in parentheses at its first use in the chapter (often the problem statement), not repeated inside the objective.
 
 ## Chapter 1
 - Aim verbs each map to objectives (design and build to the build objectives, evaluate to the evaluation objective). Drop vague modifiers such as "working" or keep them only as a deliberate commitment.
