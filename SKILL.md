@@ -1,11 +1,13 @@
 ---
 name: research-proposal-writing
-description: Use when planning, outlining, drafting, or revising a university research proposal or final-year project proposal, especially Chuka University ACSC 483/COSC 482 proposals, research questions, chapter structure, literature review, methodology, budget/time plan, APA, or supervisor/panel review. NOT FOR software-project report chapters 6-7 or final results-only sections.
+description: Use when planning, outlining, drafting, or revising a university project proposal (build a system, product or service, with deliverables, requirements, design, work plan, timeline and budget) or research proposal, especially Chuka University ACSC 483/COSC 482 proposals, objectives, chapter structure, literature review, methodology, budget/time plan, APA, or supervisor/panel review. NOT FOR final results-only sections.
 ---
 
 # Research Proposal Writing
 
 ## Overview
+
+**Proposal type first.** Decide which kind of proposal this is. Chuka ACSC 483 / COSC 482 work is a project proposal by default: the aim is to build or deliver a working system, product or service, with a built-in evaluation. Follow `references/project-proposal.md`. Use the research-proposal rules only when the supervisor or student says the work is a research proposal.
 
 Guide a research proposal from a one-page scope to defendable chapters. The core principle: the proposal justifies and makes executable **one researchable problem**; every question, objective, method, data source, metric, resource, and timeline item must trace back to it.
 
@@ -15,6 +17,7 @@ Built from the Chuka University ACSC 483 / COSC 482 project documentation guidel
 
 Load only the reference needed for the current task:
 
+- Project proposal mode (default for Chuka final-year projects): `references/project-proposal.md`
 - One-page scope, research questions, objectives, project focus: `references/scoping.md`
 - Course structure, formatting, APA, delivery rules: `references/chuka-guideline.md`
 - Chapter 1 Introduction: `references/introduction.md`
@@ -28,11 +31,11 @@ Load only the reference needed for the current task:
 
 ## Core Rules
 
-1. **Research genre, not product documentation.** A system, app, or repo is the vehicle/context. Define the problem, gap, research questions, method, evaluation, and expected contribution. Do not let a feature list become the proposal.
-2. **Chapter map.** Unless a supervisor template supplies another outline, use the guideline's proposal-facing chapters: Chapter 1 Introduction; Chapter 2 Literature Review; Chapter 3 Methodology; Chapter 4 Resources Required/Budget; Chapter 5 Time Plan; References; Appendices. Omit software-phase report Chapters 6-7 (system investigation/analysis/requirements and system design) unless the supervisor requires them.
+1. **Match the genre.** In project mode (default), the system is the subject: define the problem, proposed solution, objectives and deliverables, requirements, design, work plan, timeline, budget, and a built-in evaluation. In research mode, the system is only the vehicle: define the problem, gap, research questions, method, evaluation, and expected contribution. Either way, do not let a loose feature list become the proposal.
+2. **Chapter map.** Unless a supervisor template supplies another outline, use the guideline's proposal-facing chapters: Chapter 1 Introduction; Chapter 2 Literature Review; Chapter 3 Methodology; Chapter 4 Resources Required/Budget; Chapter 5 Time Plan; References; Appendices. In project mode, add Chapter 6 (system investigation, analysis and requirements) and Chapter 7 (system design) when the full project documentation is written. In research mode, omit 6-7 unless the supervisor requires them.
 3. **Scope before prose.** Produce the one-page scope first: title, problem and gap, central research question with sub-questions/objectives, proposed methods with data and evaluation, feasibility evidence, expected contributions/deliverables, scope boundaries, milestones. Do not draft chapters until the scope is settled; label any provisional draft as such.
 4. **Alignment table.** For every research question, map: RQ -> objective -> method/activity -> data/materials -> evaluation metric/analysis -> expected output. No orphan questions, objectives, methods, or metrics.
-5. **Objectives are research actions, not feature promises.** Use verbs such as determine, compare, evaluate, establish, design-and-evaluate. "Implement X" is only acceptable when linked to an evaluation question and measurable criterion.
+5. **Objectives are actions with measurable criteria, not vague feature promises.** Project mode: design, develop, implement, integrate, test, evaluate, each with an acceptance criterion. Research mode: determine, compare, evaluate, establish; "implement X" only when linked to an evaluation question and criterion.
 6. **Evidence over assertion.** Every problem, gap, or feasibility claim needs a citation, project evidence, or pilot result. Never invent citations, results, costs, dates, datasets, or approvals. Mark gaps `[needs citation]`, `[needs evidence]`, or `[verify]`.
 7. **Paragraph clarity.** One message per paragraph; topic sentence first; define new terms before reuse; keep terminology stable; connect sentences by cause, contrast, consequence, refinement, or example. Run a reverse outline on each drafted section.
 8. **Review honestly.** Treat claims as unsupported until evidence is named. Distinguish preliminary pilot evidence from general proof; state sample size and conditions.
@@ -54,8 +57,8 @@ When asked to review a proposal, return: verdict, issues ranked `critical / majo
 
 ## Gotchas
 
-- The course guideline is a software-project report format; its Chapters 6-7 and demo rules are report expectations, not automatic research-proposal chapters. Include them only when the supervisor/template requires them.
-- Do not turn every repo feature into an objective. Objectives must answer research questions and have metrics.
+- The guideline's Chapters 6-7 and oral demo belong to the full project documentation. Include them in project mode when the full documentation is being written; omit them from a research proposal unless the supervisor requires them.
+- Do not turn every repo feature into an objective. Objectives must have criteria and trace to the problem.
 - Do not write the Literature Review as an annotated list of sources. Organize by themes and end each theme with the gap it exposes.
 - Do not promise inaccessible data, unavailable participants, or unowned software. Name public, permitted, or institutional sources and required approvals.
 - The guideline's Time Plan says to use a Gantt chart and plan for each day. Check the supervisor's actual granularity before committing to daily versus weekly rows.
@@ -63,7 +66,7 @@ When asked to review a proposal, return: verdict, issues ranked `critical / majo
 - If the user says "presentation", clarify whether they mean the written proposal document, a slide deck derived from it, or both before changing the structure.
 - Do not let drafting notes leak into proposal prose. Before producing a Word or PDF file, remove paragraph role labels, bold lead-ins, em dashes, curly quotes, and any generic closing paragraph.
 - A repo given as context is background, not content. Do not report its pilots, experiments, benchmark numbers, failures, or work-in-progress in the proposal. Propose the working solution and the study that will test it, and state targets as plans.
-- Objectives must not presuppose results ("improves", "solve"). Use develop and evaluate. Write hypotheses as one pair per outcome (time, accuracy), stated neutrally ("differs"). Every promise in the background ("this study will check") needs a matching objective or research question.
+- Objectives must not presuppose results ("improves", "solve"). Use develop and evaluate. In research mode write hypotheses as one pair per outcome (time, accuracy), stated neutrally ("differs"). In project mode hypotheses are conditional: use an Evaluation Criteria paragraph unless the supervisor wants them. Every promise in the background ("this study will check") needs a matching objective or research question.
 - Keep each chapter to its job (`references/chapter-boundaries.md`). Chapter 1 states the problem, objectives, questions, hypotheses and expected outputs; test sizes, target rationale, test choice, tails, controlled variables, scoring rubrics, and consent mechanics belong in Chapter 3; extra literature belongs in Chapter 2. When the user says something is over-scoped, cut it, and save the cut text in a carryover note for the right chapter.
 - Targets in objectives may carry numbers, but their basis and test-set size go in Chapter 3. Do not defend targets with literature in Chapter 1 unless the user asks for a one-line rationale.
 - Do not add sources the user did not ask for. Fill a citation gap by hedging the claim ("may") when the original sources cannot support it, and verify author, year, volume, pages and every quoted figure against the source before citing.

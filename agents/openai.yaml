@@ -1,4 +1,4 @@
 interface:
   display_name: "Research Proposal Writing"
-  short_description: "Plan, draft, and review university research proposals"
-  default_prompt: "Use $research-proposal-writing to scope and draft my final-year research proposal."
+  short_description: "Plan, draft, and review university project and research proposals"
+  default_prompt: "Use $research-proposal-writing to scope and draft my final-year project proposal."
