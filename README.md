@@ -1,5 +1,3 @@
-# research-proposal-writing
-
 ![Research Proposal Writing: an agent skill to scope, draft, verify, review and build a project proposal PDF](assets/banner.png)
 
 An agent skill for planning, drafting, reviewing and building PDFs for university **project proposals** (build a system, product or service) and, when asked, **research proposals**. It is built around the Chuka University ACSC 483 / COSC 482 project documentation guideline and adapts to any department template.
