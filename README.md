@@ -1,5 +1,7 @@
 # research-proposal-writing
 
+![Research Proposal Writing: an agent skill to scope, draft, verify, review and build a project proposal PDF](assets/banner.png)
+
 An agent skill for planning, drafting, reviewing and building PDFs for university **project proposals** (build a system, product or service) and, when asked, **research proposals**. It is built around the Chuka University ACSC 483 / COSC 482 project documentation guideline and adapts to any department template.
 
 It works with agents that read `SKILL.md` skills (Claude Code, pi, Codex and similar). It is not an official Chuka University product. A supervisor's or department's template always overrides it.
@@ -63,6 +65,7 @@ references/
   prose-style.md              pdf-output.md
 agents/openai.yaml            display metadata
 .claude-plugin/               plugin and marketplace manifests
+assets/                       banner image (banner.svg is the source)
 skills/research-proposal-writing/   the real files (root entries are symlinks)
 ```
 
