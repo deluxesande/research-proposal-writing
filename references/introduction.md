@@ -14,7 +14,7 @@ The guideline's Chapter 1 layout:
   - 1.3.2 Objectives
 - 1.4 Significance of Project
 
-Chuka student projects have used this extended layout when the supervisor allows it: 1.3 Proposed Solution (short); 1.4 Aim and Objectives (1.4.1 General Objective, 1.4.2 Specific Objectives, 1.4.3 Research Questions, 1.4.4 Hypotheses); 1.5 Significance of the Study; 1.6 Scope and Limitations; 1.7 Assumptions; 1.8 Definition of Terms; 1.9 Conceptual Framework. Use "study", not "project". See `references/chapter-boundaries.md` for what to keep out of this chapter.
+Preferred Chapter 1 order (the student confirmed this): 1.1 Background to the Study; 1.2 Problem Statement; 1.3 Main and Specific Objectives (1.3.1 Main Objective, 1.3.2 Specific Objectives); 1.4 Research Questions and Hypotheses (1.4.1, 1.4.2); 1.5 Significance and Justification of the Study; 1.6 Scope of the Study; 1.7 Limitations and Assumptions (1.7.1, 1.7.2); 1.8 Operational Definitions; 1.9 Expected Outputs; then References. There is no separate Introduction, Proposed Solution, or Conceptual Framework section: describe the solution under Expected Outputs. Use "study", not "project". See `references/chapter-boundaries.md` for what to keep out of this chapter.
 
 If the supervisor template allows a separate **Research Questions** subsection, place it next to Aim/Objectives; otherwise integrate the questions clearly in 1.3/Objectives.
 

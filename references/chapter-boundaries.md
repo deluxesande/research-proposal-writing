@@ -4,17 +4,16 @@ Keep each chapter to its job. Over-scoped chapters are the most common review co
 
 ## Chapter 1: Introduction
 
-Keep:
-- 1.0 overview that lists the sections in the order they actually appear.
+Keep, in this order:
 - 1.1 Background: funnel from context to the difficulty. Use the sources the student already has. Hedge claims that have no source ("may") and do not add new literature.
 - 1.2 Problem Statement: neutral. Hedge or cite every claim about the population. No solution, no study design, no presupposed result. End on the problem, its consequence, and the gap, and name the target population.
-- 1.3 Proposed Solution: short, high level. Technical detail goes to Chapter 3.
-- Aim and objectives: General Objective starts "To develop and evaluate" (never "To solve"). Specific objectives use one verb each, map one-to-one to research questions, and may carry numeric targets. Split a design objective from an evaluation objective.
-- Research questions: central question phrased "how does ... affect ...", with sub-questions for each component.
-- Hypotheses: one null and alternative pair per outcome (for example time and accuracy). Neutral wording. Say objectives that are descriptive or developmental have none.
-- Significance: proportionate, no claimed results. One or two paragraphs unless asked to split by beneficiary.
-- Scope and limitations: one unit, one institution, one lecturer, small sample, CPU-only, and validity threats (accent, code-switching, jargon, recording quality, connectivity). Explain or drop any exclusion; never leave an unexplained term. One sentence that permissions and consent are described in Chapter 3.
-- Assumptions and a short definition of terms (operational, one line each). Optional text-only conceptual framework (inputs, process, outputs, outcomes).
+- 1.3 Main and Specific Objectives: the main objective starts "To develop and evaluate" (never "To solve"). Specific objectives use one verb each, map one-to-one to research questions, and may carry numeric targets. Split a design objective from an evaluation objective.
+- 1.4 Research Questions and Hypotheses: central question phrased "how does ... affect ...", with sub-questions per component. One null and alternative pair per outcome (for example time and accuracy), neutral wording. Say descriptive or developmental objectives have no hypotheses.
+- 1.5 Significance and Justification: proportionate, no claimed results.
+- 1.6 Scope: one unit, one institution, one lecturer, CPU-only, small sample. One sentence that permissions and consent are described in Chapter 3. Explain or drop any exclusion.
+- 1.7 Limitations and Assumptions: validity threats (accent, code-switching, jargon, recording quality, connectivity, volunteer bias) and plain assumptions.
+- 1.8 Operational Definitions: one line each, only for terms the objectives and hypotheses depend on.
+- 1.9 Expected Outputs: the solution at a high level plus the measured results and comparison the study will produce. Technical detail goes to Chapter 3.
 
 Cut and defer:
 - To Chapter 3: test-set size and how many past papers or lectures, which years, basis for numeric targets, test choice and significance level, one- or two-tailed reasoning, controlled variables and variable tables, scoring rubrics and who scores, measurement procedures, consent and ethics clearance mechanics, student voices in recordings, data-protection steps.
