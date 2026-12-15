@@ -60,3 +60,4 @@ When asked to review a proposal, return: verdict, issues ranked `critical / majo
 - When the user asks for one page, keep it to one page; move rationale to questions instead of expanding the brief.
 - If the user says "presentation", clarify whether they mean the written proposal document, a slide deck derived from it, or both before changing the structure.
 - Do not let drafting notes leak into proposal prose. Before producing a Word or PDF file, remove paragraph role labels, bold lead-ins, em dashes, curly quotes, and any generic closing paragraph.
+- A repo given as context is background, not content. Do not report its pilots, experiments, benchmark numbers, failures, or work-in-progress in the proposal. Propose the working solution and the study that will test it, and state targets as plans.
