@@ -14,7 +14,7 @@ The guideline's Chapter 1 layout:
   - 1.3.2 Objectives
 - 1.4 Significance of Project
 
-Project mode (default): use the template headings exactly (1.0 to 1.4, with 1.3.1 Aim and 1.3.2 Objectives) and add 1.3.3 Research Questions, 1.3.4 Evaluation Criteria, 1.5 Scope, Limitations and Assumptions, and 1.6 Operational Definitions only as additions. Deliverables go inside 1.3. See `references/project-proposal.md` and `references/chapter-boundaries.md`.
+Project mode (default): use the template headings exactly, 1.0 to 1.4 with 1.3.1 Aim and 1.3.2 Objectives, and stop at 1.4. Deliverables go inside 1.3. Add research questions, evaluation criteria, scope, limitations, assumptions or definitions only when asked. See `references/project-proposal.md` and `references/chapter-boundaries.md`.
 
 If the supervisor template allows a separate **Research Questions** subsection, place it next to Aim/Objectives; otherwise integrate the questions clearly in 1.3/Objectives.
 
