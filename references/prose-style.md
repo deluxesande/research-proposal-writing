@@ -4,7 +4,7 @@ Apply these rules to every drafted or revised proposal section, from scope notes
 
 ## Punctuation and characters
 
-- Do not use em dashes or en dashes. Replace them with commas, parentheses, colons, or two short sentences. Name the punctuation if you must refer to it in instructions. One exception: APA 7 page ranges in the reference list use an en dash (137\u2013142 written with the real character). Keep hyphens everywhere else.
+- Do not use em dashes or en dashes. Replace them with commas, parentheses, colons, or two short sentences. Name the punctuation if you must refer to it in instructions. One exception: APA 7 page ranges in the reference list use an en dash (for example 137 to 142 with a real en dash between the numbers). Keep hyphens everywhere else.
 - Use standard ASCII punctuation only: straight quotes (" and '), standard hyphens (-), and plain ellipsis dots. Do not use smart or curly quotes.
 - Do not use arrows, decorative Unicode symbols, or emojis in proposal text.
 - If a chapter heading uses a colon, keep the colon consistent across the document.
