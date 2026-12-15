@@ -12,8 +12,7 @@ Keep, in this order:
 - 1.5 Significance and Justification: proportionate, no claimed results.
 - 1.6 Scope: one unit, one institution, one lecturer, CPU-only, small sample. One sentence that permissions and consent are described in Chapter 3. Explain or drop any exclusion.
 - 1.7 Limitations and Assumptions: validity threats (accent, code-switching, jargon, recording quality, connectivity, volunteer bias) and plain assumptions.
-- 1.8 Operational Definitions: one line each, only for terms the objectives and hypotheses depend on.
-- 1.9 Expected Outputs: the solution at a high level plus the measured results and comparison the study will produce. Technical detail goes to Chapter 3.
+- 1.8 Expected Outputs: the solution at a high level plus the measured results and comparison the study will produce. Technical detail goes to Chapter 3.
 
 Cut and defer:
 - To Chapter 3: test-set size and how many past papers or lectures, which years, basis for numeric targets, test choice and significance level, one- or two-tailed reasoning, controlled variables and variable tables, scoring rubrics and who scores, measurement procedures, consent and ethics clearance mechanics, student voices in recordings, data-protection steps.
