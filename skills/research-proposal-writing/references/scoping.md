@@ -1,85 +1,48 @@
-# One-Page Research Proposal Scope
+# One-page scope
 
-## Goal
+Settle what will be built, how it will be evaluated and what it will deliver before drafting chapters. The output is a decision brief, not chapter prose. When the scope is unclear, ask in rounds with a recommended answer for each question, look up facts you can find yourself (read the repo stack), and wait for the user's decisions.
 
-Settle **what the study will investigate, how it will be evaluated, and what it will contribute** before drafting chapters. The output is a one-page decision brief, not chapter prose.
+## Project-mode brief (default)
 
-Use a grilling/design-tree approach when the scope is unclear: identify open decisions, ask the current frontier of questions in rounds with a recommended answer for each, look up environment facts yourself, and wait for the user's decisions before acting.
+```markdown
+# <Working title: names the system, the users and the setting>
 
-## Required one-page sections
+**Problem:** who is affected, what currently fails, where, and the consequence. Evidence or [needs evidence].
+**Proposed solution:** what will be built, at a high level, and for whom.
+**Deliverables:** the app, backend, components and documents that will exist at the end.
+**Objectives:** each one an action with a "judged by" criterion.
+**Evaluation:** what will be compared with what, among whom, at what scale.
+**Feasibility evidence:** what already exists, what data and permissions are available. State the limits of any pilot.
+**Scope boundaries:** what is out of scope.
+**Workload check:** components counted; the minimum end-to-end flow if time runs short.
+**Milestones:** main activities, review points, submission.
+**Open decisions:** listed, not silently assumed.
+```
 
-1. **Working title** - specific enough to name the problem, context, and approach; avoid vague topic labels.
-2. **Problem and gap** - who is affected, what currently fails, where it happens, why it matters; include evidence or mark `[needs evidence]`.
-3. **Central research question** - one answerable question. Add 2-4 sub-questions if needed.
-4. **Proposed methods and evaluation** - for each research question: design/approach, data or materials, baseline/comparison, evaluation metric or analysis, expected output.
-5. **Feasibility evidence** - existing pilot results, implemented artifacts, accessible datasets, skills, permissions. State limits of any pilot evidence.
-6. **Expected contributions and deliverables** - what new knowledge/evidence the study adds and what artifact/document will be produced.
-7. **Scope boundaries** - what is explicitly out of scope or left to future work.
-8. **Milestones** - a lightweight schedule of main activities, review points, and final submission.
+## Objective test (project mode)
 
-## Research question and objective test
+Weak: "To implement modules A and B", "To build an app for students", "To improve performance".
+Stronger: "To design and develop a component that does X, judged by Y."
 
-A strong research question is:
-
-- **Answerable** with available time, data, and methods
-- **Focused** on a specific problem or comparison, not "does the system work?"
-- **Measurable/analysable**: names outcome variables or qualitative evidence
-- **Relevant** to the stated problem and literature gap
-- **Feasible** under course constraints, permissions, and CPU/budget limits
-
-Good shapes: "How accurately/efficiently does X recover/classify/detect Y under condition Z?", "To what extent does method A improve metric M over baseline B on dataset D?", "What trade-offs arise when X is used for Y in context Z?"
-
-Weak shapes to rewrite: "To implement modules A and B", "To build an app for students", "To study the system", "To improve performance" (no metric or baseline).
-
-Objectives should map one-to-one to questions. Use verbs such as determine, establish, evaluate, compare, design-and-evaluate. If an objective names "implement", add the evaluation criterion and the question it serves.
-
-Keep the forms distinct: a research question is a **question** ("How accurately does X recover Y under condition Z?"); an objective is a **statement of action** ("To evaluate X against baseline B on dataset D using metric M."). Do not label a "To compare..." sentence as RQ1.
+- One action verb each.
+- Parallel structure: if one objective has a "judged by" clause, all do.
+- The criterion covers everything the objective promises (if it promises notes that keep worked examples, the criterion checks the notes and not only the transcripts).
+- Every promise elsewhere ("if nothing matches, it says so") sits inside an objective's criterion.
+- No numeric targets in Chapter 1 unless the student supplies them or a source supports them. Targets and their basis go in Chapter 3.
+- Define a measure in a few words where it first appears (for example "recovery time", "recovery accuracy: how fully the answer matches the lecturer's recorded explanation").
 
 ## Alignment table
 
-Fill this before drafting:
+Fill before drafting and keep it current:
 
-| RQ | Objective | Method / Activity | Data / Materials | Evaluation Metric / Analysis | Expected Output |
+| Objective | Method / activity | Data / materials | Measure / criterion | Expected output | Chapter that owns it |
 | --- | --- | --- | --- | --- | --- |
-| RQ1 | ... | ... | ... | ... | ... |
 
-No row may be empty. No orphan method, metric, or resource.
-
-## One-page brief template
-
-```markdown
-# <Working title>
-
-**Problem and gap:** ...
-
-**Central research question:** ...
-
-**Sub-questions / objectives:**
-- RQ1: ... -> To ... 
-- RQ2: ... -> To ...
-
-**Methods and evaluation:**
-- RQ1: <design> using <data/materials>; evaluate with <metric/analysis>.
-- RQ2: ...
-
-**Feasibility evidence:** ... (cite evidence; note sample limits)
-
-**Expected contributions and deliverables:** ...
-
-**Scope boundaries:** ...
-
-**Milestones:** ...
-
-**Open decisions:** ...
-```
+No row empty, no orphan method or measure. Research mode adds a research-question column (`references/research-mode.md`).
 
 ## Checklist
 
-- Fits on one page.
-- Problem is stated before the solution.
-- Every research question has method, data, evaluation, and output.
-- Objectives are research/evaluation actions, not feature promises.
-- Existing pilot evidence is labeled as preliminary with its conditions.
-- Scope boundaries are explicit.
-- No invented citations, costs, dates, or results.
-- Open decisions are listed rather than silently assumed.
+- Fits one page. Problem before solution.
+- Every objective has a method, data, criterion and output.
+- Pilot evidence is labelled preliminary, with conditions.
+- Boundaries explicit. No invented citations, costs, dates or results.

@@ -1,6 +1,10 @@
 {
   "name": "research-proposal-writing",
-  "description": "Write, structure and review Chuka University ACSC 483 / COSC 482 project proposals and research proposals.",
-  "version": "1.0.0",
-  "author": { "name": "Deluxe Sande" }
+  "description": "Write, structure and review Chuka University ACSC 483 / COSC 482 project proposals (default) and research proposals, with chapter drafting, source verification, review and PDF building.",
+  "version": "2.0.0",
+  "author": { "name": "Deluxe Sande" },
+  "homepage": "https://github.com/deluxesande/research-proposal-writing",
+  "repository": "https://github.com/deluxesande/research-proposal-writing",
+  "license": "MIT",
+  "keywords": ["research-proposal", "project-proposal", "chuka-university", "academic-writing", "apa", "skill"]
 }

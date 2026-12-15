@@ -1,4 +1,4 @@
 interface:
   display_name: "Research Proposal Writing"
-  short_description: "Plan, draft, and review university project and research proposals"
-  default_prompt: "Use $research-proposal-writing to scope and draft my final-year project proposal."
+  short_description: "Plan, draft, review and build PDFs for university project proposals (Chuka ACSC 483 / COSC 482) and research proposals"
+  default_prompt: "Use $research-proposal-writing to scope, draft or review my final-year project proposal chapter."

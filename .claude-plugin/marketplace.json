@@ -5,7 +5,7 @@
     {
       "name": "research-proposal-writing",
       "source": "./",
-      "description": "Skill for writing and reviewing Chuka University project and research proposals."
+      "description": "Agent skill for scoping, drafting, reviewing and building PDFs for Chuka University project proposals (default) and research proposals."
     }
   ]
 }

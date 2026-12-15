@@ -1,45 +1,32 @@
-# Plain Proposal Prose
+# Plain proposal prose
 
-Apply these rules to every drafted or revised proposal section, from scope notes through chapters and appendices. The aim is writing that reads like a careful student wrote it: plain, specific prose that renders cleanly in Word or a PDF. Supervisor or department templates still win where they differ.
+Apply to every drafted or revised section and to every Word or PDF you build. The aim is plain, specific prose that reads like a careful student wrote it and renders cleanly. A supervisor or department template still wins where it differs.
 
-## Punctuation and characters
+## Characters and punctuation
+- No em dashes or en dashes. Use commas, parentheses, colons or two short sentences. One exception: real en dashes in APA page ranges in the reference list. Keep hyphens everywhere else.
+- ASCII only in prose: straight quotes, plain hyphens, plain ellipsis dots. No curly quotes, arrows, decorative symbols or emojis. Diacritics in author names in references are fine.
+- Keep colon use in chapter headings consistent.
 
-- Do not use em dashes or en dashes. Replace them with commas, parentheses, colons, or two short sentences. Name the punctuation if you must refer to it in instructions. One exception: APA 7 page ranges in the reference list use an en dash (for example 137 to 142 with a real en dash between the numbers). Keep hyphens everywhere else.
-- Use standard ASCII punctuation only: straight quotes (" and '), standard hyphens (-), and plain ellipsis dots. Do not use smart or curly quotes.
-- Do not use arrows, decorative Unicode symbols, or emojis in proposal text.
-- If a chapter heading uses a colon, keep the colon consistent across the document.
-
-## Sentence structure and rhythm
-
-- Vary sentence length naturally. Mix short sentences with medium ones. Let a short sentence carry a key point.
-- Do not use "It's not X, it's Y" or "More than just X, it's Y" framing. State the point directly.
-- Avoid defaulting to groups of three (triads) in lists or sentences. Use two items when two are meant, four when four are meant.
-- Do not start every paragraph with the same transition or end every paragraph with a summary sentence.
-- Prefer concrete subjects and active verbs. Say who does what to which object.
+## Rhythm and structure
+- Vary sentence length. Let a short sentence carry a key point.
+- Do not write "It's not X, it's Y" or "more than just X". State the point.
+- Avoid reflexive triads. Use two items when two are meant, four when four are meant.
+- Do not start every paragraph with the same transition or end each with a summary sentence.
+- Prefer concrete subjects and active verbs: who does what to which object.
+- One message per paragraph, topic sentence first. Define a term before reuse and keep terminology stable. Connect sentences by cause, contrast, consequence, refinement or example.
+- Split a sentence that carries a finding and its caveat. Write the caveat as its own sentence.
 
 ## Vocabulary and tone
+- Simple verbs, concrete nouns. Cut filler such as delve, tapestry, crucial, testament, landscape, leverage, streamline, foster, underscore, pivotal, intricate, vibrant.
+- No generic closing paragraph ("In conclusion", "Overall", "Ultimately"). End on the last substantive point.
+- State limits plainly. One hedge per claim ("may", never "it is reasonable to expect that ... may"). Never presuppose a result ("improves", "reduces", "solves").
+- Do not use to-do phrasing in chapter prose ("Chapter 3 therefore needs to set"). Write what the next chapter does ("Chapter 3 sets").
+- British or American spelling: follow the earlier chapters.
 
-- Use simple, direct verbs and concrete nouns.
-- Cut AI filler words and cliches. Avoid words such as: delve, tapestry, crucial, testament, landscape, leverage, streamline, foster, underscore, pivotal, intricate, vibrant. Use the plain word instead.
-- Do not add a generic closing paragraph that starts with "In conclusion," "Overall," or "Ultimately." End on the last substantive point or a specific consequence.
-- State limits and uncertainty directly. Do not inflate claims with grand significance language.
-
-## Layout and formatting for PDF
-
-- Favor cohesive paragraphs over long bulleted lists. Use a list only when the content is truly a sequence, a set of options, or parallel items such as objectives or research questions.
-- Use bold text only for actual headings and critical terms. Never use random bolded lead-ins on every bullet point or paragraph.
-- Keep formatting clean and linear so it converts cleanly to PDF: no decorative boxes, no nested lists where prose works, and no awkward spacing.
-- When generating Word or PDF output, verify that no dashes, curly quotes, emojis, or drafting labels leaked into the final file.
+## Layout
+- Favour paragraphs over bullets. Use a list only for sequences, options or parallel items such as objectives.
+- Bold only for headings and critical terms. No bold lead-ins on bullets.
+- No decorative boxes or nested lists where prose works.
 
 ## Revision pass
-
-Search the draft for each item, then fix every hit:
-
-1. Em dashes, en dashes, smart quotes, arrows, and other non-ASCII characters.
-2. "not ... but", "not just", "more than just", and similar contrast frames.
-3. Triads in a single sentence or list.
-4. Filler words from the list above.
-5. Closing paragraphs that begin "In conclusion", "Overall", or "Ultimately".
-6. Bold lead-ins and bullet points that should be paragraphs.
-
-Read the section aloud once. If a sentence sounds like a slogan or a template, rewrite it plainly and shorten it.
+Search the draft for: non-ASCII characters and dashes; "not ... but", "not just", "more than just"; triads; filler words; closing paragraphs that begin "In conclusion", "Overall" or "Ultimately"; "needs to", "has to be", "therefore needs"; bold lead-ins. Fix every hit. Read it aloud once and rewrite any sentence that sounds like a slogan.
