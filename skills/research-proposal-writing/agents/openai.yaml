@@ -1,4 +1,6 @@
 interface:
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.png"
   display_name: "Research Proposal Writing"
   short_description: "Plan, draft, review and build PDFs for university project proposals (Chuka ACSC 483 / COSC 482) and research proposals"
   default_prompt: "Use $research-proposal-writing to scope, draft or review my final-year project proposal chapter."

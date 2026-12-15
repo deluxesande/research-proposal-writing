@@ -63,9 +63,9 @@ references/
   chapters-4-5-budget-time.md chapters-6-7.md   chapter-boundaries.md
   review.md                   critique-checklist.md
   prose-style.md              pdf-output.md
-agents/openai.yaml            display metadata
+agents/openai.yaml            display metadata and icons (skills/research-proposal-writing/assets/icon.*)
 .claude-plugin/               plugin and marketplace manifests
-assets/                       banner image (banner.svg is the source)
+assets/                       README banner (banner.svg is the source)
 skills/research-proposal-writing/   the real files (root entries are symlinks)
 ```
 
