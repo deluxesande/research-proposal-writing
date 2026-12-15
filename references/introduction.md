@@ -14,6 +14,8 @@ The guideline's Chapter 1 layout:
   - 1.3.2 Objectives
 - 1.4 Significance of Project
 
+Chuka student projects have used this extended layout when the supervisor allows it: 1.3 Proposed Solution (short); 1.4 Aim and Objectives (1.4.1 General Objective, 1.4.2 Specific Objectives, 1.4.3 Research Questions, 1.4.4 Hypotheses); 1.5 Significance of the Study; 1.6 Scope and Limitations; 1.7 Assumptions; 1.8 Definition of Terms; 1.9 Conceptual Framework. Use "study", not "project". See `references/chapter-boundaries.md` for what to keep out of this chapter.
+
 If the supervisor template allows a separate **Research Questions** subsection, place it next to Aim/Objectives; otherwise integrate the questions clearly in 1.3/Objectives.
 
 ## What each part must do
@@ -37,7 +39,7 @@ Briefly state what the chapter covers and how it is organized. Keep it short.
 
 ### 1.3 Proposed Solution, Aim, and Objectives
 - Describe the proposed approach/system at a high level and how it addresses the stated problem. This is not a design chapter; keep implementation detail for Methodology.
-- **Aim:** one sentence naming the overall research goal and context.
+- **Aim / General Objective:** one sentence naming the overall research goal and context. Start "To develop and evaluate", never "To solve".
 - **Objectives:** 3-5 concise, measurable/evaluable statements that operationalize the aim. Each objective maps to a research question, a method, data, and an evaluation.
 - Prefer verbs such as determine, establish, evaluate, compare, design-and-evaluate. Avoid a feature checklist and avoid "to implement X" without an evaluation question.
 

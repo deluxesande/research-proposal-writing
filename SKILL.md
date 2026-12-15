@@ -23,6 +23,8 @@ Load only the reference needed for the current task:
 - Chapter 4 Resources/Budget and Chapter 5 Time Plan: `references/budget-timeline.md`
 - Flow, reverse outlining, claim-evidence mapping, adversarial review: `references/review.md`
 - Plain prose, ASCII punctuation, PDF-safe layout: `references/prose-style.md`
+- What belongs in which chapter, and what to cut when told something is over-scoped: `references/chapter-boundaries.md`
+- Cover page, PDF/Word build, hyphens and page numbers: `references/pdf-output.md`
 
 ## Core Rules
 
@@ -61,4 +63,8 @@ When asked to review a proposal, return: verdict, issues ranked `critical / majo
 - If the user says "presentation", clarify whether they mean the written proposal document, a slide deck derived from it, or both before changing the structure.
 - Do not let drafting notes leak into proposal prose. Before producing a Word or PDF file, remove paragraph role labels, bold lead-ins, em dashes, curly quotes, and any generic closing paragraph.
 - A repo given as context is background, not content. Do not report its pilots, experiments, benchmark numbers, failures, or work-in-progress in the proposal. Propose the working solution and the study that will test it, and state targets as plans.
-- Objectives must not presuppose results ("improves", "solve"). Use develop and evaluate, and write hypotheses as one pair per outcome with the tail stated. Give every target a basis (source or reasoned benchmark) and a test-set size. Every promise in the background ("this study will check") needs a matching objective or question.
+- Objectives must not presuppose results ("improves", "solve"). Use develop and evaluate. Write hypotheses as one pair per outcome (time, accuracy), stated neutrally ("differs"). Every promise in the background ("this study will check") needs a matching objective or research question.
+- Keep each chapter to its job (`references/chapter-boundaries.md`). Chapter 1 states the problem, solution, objectives and hypotheses; test sizes, target rationale, test choice, tails, controlled variables, scoring rubrics, and consent mechanics belong in Chapter 3; extra literature belongs in Chapter 2. When the user says something is over-scoped, cut it, and save the cut text in a carryover note for the right chapter.
+- Targets in objectives may carry numbers, but their basis and test-set size go in Chapter 3. Do not defend targets with literature in Chapter 1 unless the user asks for a one-line rationale.
+- Do not add sources the user did not ask for. Fill a citation gap by hedging the claim ("may") when the original sources cannot support it, and verify author, year, volume, pages and every quoted figure against the source before citing.
+- Word and PDF output (cover page, section breaks, hyphens, en dash page ranges) follows `references/pdf-output.md`.
