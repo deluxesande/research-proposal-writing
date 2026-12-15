@@ -63,3 +63,4 @@ Stronger: "To evaluate whether replacing <method A> with <method B> reduces <met
 - Significance is proportionate to what the study can produce within its timeline.
 - Paragraphs each carry one message; topic sentences are first.
 - Reverse outline maps every paragraph to the aim/question.
+- Prose follows `references/prose-style.md`: ASCII punctuation, no em or en dashes, varied rhythm, concrete wording, and no generic closing paragraph.

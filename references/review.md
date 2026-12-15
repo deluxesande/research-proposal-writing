@@ -16,6 +16,8 @@ Check as an external reader:
 
 Useful section headers/transition phrases during drafting: because, however, therefore, for example, in contrast, as a result. Keep terminology stable across chapters.
 
+Prose style is part of flow. Run the revision pass in `references/prose-style.md` on every drafted section before review.
+
 ## 2. Reverse outlining
 
 For each section:
@@ -84,4 +86,4 @@ Return:
 2. **Issues:** ranked `critical`, `major`, `minor`, each with location, failure criterion, and concrete fix.
 3. **Claim-evidence map** for major claims if the draft contains claims.
 4. **Required evidence/decisions list** rather than inventing missing facts.
-5. **Self-review checklist:** clarity, flow, terminology consistency, RQ alignment, unsupported claims, missing evidence.
+5. **Self-review checklist:** clarity, flow, plain prose style, terminology consistency, RQ alignment, unsupported claims, missing evidence.
