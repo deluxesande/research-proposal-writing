@@ -13,6 +13,12 @@ Use this when reviewing any chapter, not only Chapter 1. These checks come from 
 8. **Terminology.** One term per concept across chapters (project, not study, except the template heading). A constraint such as CPU-only must be explained where it first appears or left out.
 9. **Template and format.** Headings and numbering match the Chuka guideline; prose follows `references/prose-style.md`; references are APA with italics and en dash page ranges; cover page follows `references/pdf-output.md`.
 
+10. **Parallel structure.** If most objectives (or sections, or requirements) carry a "judged by" clause or a criterion, every one must. Flag the odd one out, including the evaluation objective ("judged by comparing recovery time and accuracy with and without Rin").
+11. **Terms used before they are explained.** Any measure in an objective, question or problem statement (accuracy, recovery time, relevance) needs a one-phrase in-place explanation at first use, or a definition section. Example: "accuracy (how fully the student's answer matches the lecturer's recorded explanation)".
+12. **Dangling references after a cut.** When evidence is moved to another section, check that the later section still introduces what it refers to ("the sources a student turns to instead" needs "such as the internet, friends, lecturers and books" or "other sources").
+13. **Stacked hedges.** One hedge per claim. "It is reasonable to expect that ... may" becomes "... may".
+14. **Design rationale.** A one-line rationale in Chapter 1 (for example ordinary processors) is fine, but Chapter 3 or 7 must confirm it. Flag it if nothing later owns it.
+
 ## Chapter 1
 - Aim verbs each map to objectives (design and build to the build objectives, evaluate to the evaluation objective). Drop vague modifiers such as "working" or keep them only as a deliberate commitment.
 - Every quality word in the Aim ("relevant") is defined by an objective criterion.
