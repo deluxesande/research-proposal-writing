@@ -29,3 +29,13 @@ Style: all bold, centered, no labels, large enough to read from a distance (univ
 - Exception: APA page ranges in the reference list use a real en dash (137-142 written with U+2013).
 - Italicize journal names, volume numbers and proceedings titles in references.
 - If a review copy shows "pastpaper" or "notetaking", check whether it is only a line-break artefact before changing the source.
+
+## Build notes from practice
+- python-docx (install in a temp venv: `python3 -m venv /tmp/v && /tmp/v/bin/pip install python-docx`) plus `soffice --headless --convert-to pdf` works. Set Normal to Times New Roman 12, 1.15 spacing, 1-inch margins, justified body, centered bold headings, a PAGE field in the footer, and a page break before References.
+- Keep the build script and docx in /tmp or outside the repo. Copy only the PDF next to the earlier chapter when the student asks. If the PDFs should stay out of Git, add `docs/chapter-*.pdf` to `.gitignore` (only when asked to touch the repo at all).
+- A chapter-only file has no cover page and its numbering restarts at 1; tell the student to renumber on binding. Give each chapter its own References list if Chapter 1 does.
+- Tables: Table Grid, 10 pt text, bold caption above ("Table 2.1: ..."), cite it in the text.
+- Reference lists: sort alphabetically by author, italicise titles of books, proceedings and journals plus volume, en dash in page ranges. Diacritics in author names are fine in references.
+- Hyphens lost in `pdftotext` output are usually line-break artefacts. Check with `pdftotext -layout` and the source text before changing anything, and say so when the student reports them.
+- Lint the prose part for non-ASCII characters, em dashes and filler words after each build.
+- Use A4 (8.27 x 11.69 in) for Chuka chapters. python-docx defaults to Letter, so set the section page size explicitly. If a chapter's source is lost, rebuild it from `pdftotext` and extract the crest with `pdfimages -png`.
