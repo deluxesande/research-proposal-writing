@@ -1,0 +1,11 @@
+{
+  "name": "research-proposal-writing",
+  "owner": { "name": "Deluxe Sande" },
+  "plugins": [
+    {
+      "name": "research-proposal-writing",
+      "source": "./",
+      "description": "Skill for writing and reviewing Chuka University project and research proposals."
+    }
+  ]
+}
