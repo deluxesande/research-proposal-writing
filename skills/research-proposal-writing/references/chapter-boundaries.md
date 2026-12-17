@@ -9,7 +9,7 @@ Over-scoped chapters are the most common review complaint. Keep each chapter to 
 | Test-set sizes, target values and their basis, test choice and significance level, tails, controlled variables, scoring rubrics, scorers, measurement procedures, consent and ethics mechanics, data protection, justification of every tool, processing-time criterion, note-fidelity check, language-mix and noise risks | Chapter 3 |
 | Costs and resources | Chapter 4 |
 | Schedule | Chapter 5 |
-| Survey findings, current system, requirements, channels students use | Chapter 6 |
+| Evidence about current practice from the Chapter 3 method, gaps, and requirements justified by evidence or a stated design decision | Chapter 6 |
 | Architecture, hosted versus local design, flows, screens, database | Chapter 7 |
 | Repo pilots, experiments, benchmark numbers, failures, work in progress | Not in the proposal |
 
