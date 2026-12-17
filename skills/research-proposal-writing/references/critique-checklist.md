@@ -53,7 +53,7 @@ Run on every chapter before handing it back, and on every review. Report each fi
 - Gantt chart at the supervisor's granularity, labelled as a figure. Tasks trace to objectives. Review buffers, survey and evaluation windows, approvals lead time.
 
 ## Chapters 6 and 7
-- Methods match Chapter 3. Findings come from the investigation. Each requirement traces to an objective and a finding. Each design element traces to a requirement. Hosted and local parts are explicit.
+- Use the section headings and checks in `references/chapters-6-7.md`. In Chapter 6, distinguish evidence about current practice from assumptions and design decisions. Trace each requirement to its basis, objective and acceptance check. In Chapter 7, follow a representative task through the process flow, interface and data model. Check relevant failure paths and consistency with Chapter 6.
 
 ## Cross-chapter
 - Aim, objectives, methods, requirements and design use the same terms and scope. Nothing later that Chapter 1 did not introduce; nothing in Chapter 1 left unowned.

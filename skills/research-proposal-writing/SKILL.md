@@ -34,7 +34,7 @@ Load only what the task needs.
 ## Core rules
 
 1. **One problem.** The proposal justifies and makes executable one problem. Every objective, method, data source, measure, resource and timeline item traces back to it. No orphan objectives, methods or measures.
-2. **Chapter map.** Chapter 1 Introduction; 2 Literature Review; 3 Methodology; 4 Resources Required / Budget; 5 Time Plan; References; Appendices. Chapters 6 (investigation, analysis and requirements) and 7 (design) belong to the full Phase 1 documentation, not the proposal.
+2. **Chapter map.** Chapter 1 Introduction; 2 Literature Review; 3 Methodology; 4 Resources Required / Budget; 5 Time Plan; References; Appendices. Chapter 6 covers investigation and requirements. Chapter 7 covers system design. Both belong to Phase 1. For a standalone chapter, an explicitly extended submission, or a review of supplied chapters, cover the requested chapters using `references/chapters-6-7.md`. Respect a deferred chapter.
 3. **Scope before prose.** Settle the one-page scope first. Label any provisional draft.
 4. **Objectives are actions with acceptance criteria.** Project mode: design, develop, integrate, evaluate, each "judged by" something observable. No objective presupposes a result ("improves", "solves"). The Aim's "build" verb needs an objective that owns the whole build, including app, backend and integration.
 5. **Evidence over assertion.** Every problem, gap or feasibility claim needs a citation or project evidence, or a hedge ("may"). Never invent citations, results, costs, dates, datasets or approvals. Mark gaps `[needs citation]`, `[needs evidence]` or `[verify]`.

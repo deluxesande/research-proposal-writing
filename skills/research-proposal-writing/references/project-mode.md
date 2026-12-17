@@ -16,7 +16,7 @@ A project proposal aims to build or deliver a system, product or service. It emp
 
 ## The template wins
 
-Phase 1 documentation joins three documents: the proposal (Chapters 1 to 5), the investigation and requirements (Chapter 6) and the design (Chapter 7). A proposal-only task covers Chapters 1 to 5. Use the guideline's headings and numbering exactly. Add sections only when the student or supervisor asks, and park displaced material in a carryover note (`references/chapter-boundaries.md`).
+Phase 1 documentation joins three documents: the proposal (Chapters 1 to 5), the investigation and requirements (Chapter 6) and the design (Chapter 7). Use Chapters 1 to 5 as the default proposal scope. Follow an explicit submission scope, including a requested Chapter 6 with Chapter 7 deferred. Use the guideline's headings and numbering exactly. Add sections only when the student or supervisor asks, and park displaced material in a carryover note (`references/chapter-boundaries.md`).
 
 ## Workload check
 
